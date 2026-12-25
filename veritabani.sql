@@ -40,3 +40,12 @@ INSERT INTO yemek (id, ad) VALUES
 INSERT INTO menu (tarih, yemek_id) VALUES
 ('2026-12-21', 1), ('2026-12-21', 2), ('2026-12-21', 3),
 ('2026-12-22', 4), ('2026-12-22', 5), ('2026-12-22', 3);
+INSERT INTO yemek (id, ad) VALUES
+(6, 'Domates çorbası'), (7, 'İzmir köfte'), (8, 'Makarna'),
+(9, 'Yayla çorbası'), (10, 'Nohut yemeği'),
+(11, 'Tarhana çorbası'), (12, 'Fırın tavuk'), (13, 'Bulgur pilavı');
+
+INSERT INTO menu (tarih, yemek_id) VALUES
+('2026-12-23', 6), ('2026-12-23', 7), ('2026-12-23', 8),
+('2026-12-24', 9), ('2026-12-24', 10), ('2026-12-24', 3),
+('2026-12-25', 11), ('2026-12-25', 12), ('2026-12-25', 13);
