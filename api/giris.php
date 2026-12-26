@@ -1,16 +1,14 @@
 <?php
-require __DIR__ . '/../db.php';
-require __DIR__ . '/../auth.php';
-
+require __DIR__ . '/../baglanti.php';
 $hata = '';
-
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $sorgu = $db->prepare('SELECT id, sifre_hash FROM ogrenci WHERE ogrenci_no = ?');
-    $sorgu->execute([$_POST['ogrenci_no'] ?? '']);
-    $ogrenci = $sorgu->fetch();
-
-    if ($ogrenci && password_verify($_POST['sifre'] ?? '', $ogrenci['sifre_hash'])) {
-        oturum_ac((int) $ogrenci['id']);
+    $s = $db->prepare('SELECT * FROM uyeler WHERE ogrenci_no = ?');
+    $s->execute([trim($_POST['ogrenci_no'] ?? '')]);
+    $uye = $s->fetch();
+    if ($uye && password_verify($_POST['sifre'] ?? '', $uye['sifre'])) {
+        session_regenerate_id(true);
+        $_SESSION['uye_id'] = (int) $uye['id'];
+        $_SESSION['yonetici'] = (bool) $uye['yonetici'];
         header('Location: index.php');
         exit;
     }
@@ -19,18 +17,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 ?>
 <!DOCTYPE html>
 <html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Giriş</title>
-</head>
+<head><meta charset="UTF-8"><title>Giriş</title></head>
 <body>
     <h1>Öğrenci Girişi</h1>
-    <p><?= htmlspecialchars($hata) ?></p>
+    <p><?= e($hata) ?></p>
     <form method="post">
-        <p><label>Öğrenci No <input name="ogrenci_no" required></label></p>
-        <p><label>Şifre <input type="password" name="sifre" required></label></p>
+        <p>Öğrenci No <input name="ogrenci_no" required></p>
+        <p>Şifre <input type="password" name="sifre" required></p>
         <button>Giriş yap</button>
     </form>
+    <p><a href="kayit.php">Kayıt ol</a></p>
 </body>
 </html>
