@@ -1,29 +1,192 @@
-@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+body {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: #fbf6e6; 
+    color: #1f2933;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
 
 
-body { max-width: 760px; margin: auto; padding: 20px; min-height: 100vh; box-sizing: border-box; background: #e0f4f4; color: #10343b; font-family: 'Baloo 2', sans-serif; }
-h1 { margin: 0 0 12px; padding: 24px; text-align: center; color: white; font-size: 2.4rem; background: linear-gradient(135deg, #1565c0, #26a69a); border-radius: 24px; }
+h1 {
+    margin: 0 0 18px;
+    padding: 22px 24px;
+    text-align: center;
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #1b4332, #2d6a4f);
+    border-radius: 20px;
+    box-shadow: 0 10px 24px rgba(27, 67, 50, 0.16);
+}
 h1::before { content: "🍽️ "; }
-a { display: inline-block; margin-right: 8px; padding: 4px 16px; border-radius: 20px; background: white; color: #00796b; font-weight: 800; text-decoration: none; }
+
+/* Navigasyon linkleri */
+a {
+    display: inline-block;
+    margin: 4px 6px;
+    padding: 8px 18px;
+    border-radius: 99px;
+    background: #ffffff;
+    color: #1b4332;
+    font-weight: 700;
+    font-size: 0.92rem;
+    text-decoration: none;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s, border-color 0.2s, color 0.2s;
+}
+a:hover {
+    transform: translateY(-2px);
+    border-color: #e07a5f;
+    color: #e07a5f;
+}
+
+p { text-align: center; color: #52606d; }
 p:empty { display: none; }
 
-/* Günler ve yemekler */
-h2 { margin: 28px 0 0; padding: 10px 20px; background: #00796b; color: white; border-radius: 20px 20px 0 0; }
+/* Gün başlıkları ve yemek listesi */
+h2 {
+    margin: 28px 0 0;
+    padding: 14px 20px;
+    background: #ffffff;
+    color: #1b4332;
+    font-size: 1.15rem;
+    font-weight: 800;
+    border-radius: 18px 18px 0 0;
+    border: 1px solid #eceae4;
+    border-bottom: 2px solid #e07a5f;
+}
 h2::before { content: "📅 "; }
-ul { margin: 0; padding: 12px; list-style: none; background: white; border-radius: 0 0 20px 20px; box-shadow: 0 8px 20px #00796b33; }
-li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin: 8px 0; padding: 12px 16px; background: #f3fbfb; border-left: 8px solid #26a69a; border-radius: 12px; font-size: 1.1rem; }
-li:hover { background: #d7f0ee; }
 
-/* Formlar */
-input { display: block; box-sizing: border-box; width: 100%; margin: 4px 0 12px; padding: 12px; border: 2px solid #26a69a; border-radius: 12px; font: inherit; }
-button { padding: 8px 20px; border: 0; border-radius: 12px; background: #00796b; color: white; font: inherit; cursor: pointer; }
+ul {
+    margin: 0;
+    padding: 12px;
+    list-style: none;
+    background: #ffffff;
+    border-radius: 0 0 18px 18px;
+    border: 1px solid #eceae4;
+    border-top: 0;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+    padding: 12px 16px;
+    background: #faf9f6;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: background 0.2s, transform 0.2s;
+}
+li:hover {
+    background: #f2f5f2;
+    transform: translateX(4px);
+}
+
+
+form {
+    width: 100%;
+    max-width: 400px;
+    margin: 14px auto;
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 20px;
+    border: 1px solid #eceae4;
+    box-shadow: 0 12px 32px rgba(27, 67, 50, 0.07);
+    box-sizing: border-box;
+}
+
+li form {
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    box-shadow: none;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 6px 0 16px;
+    padding: 12px 14px;
+    border: 1.5px solid #d9e2ec;
+    border-radius: 12px;
+    background: #faf9f6;
+    color: #1f2933;
+    font: inherit;
+    outline: none;
+    transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+input:focus {
+    border-color: #2d6a4f;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.12);
+}
+
+button {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 12px;
+    background: #e07a5f; 
+    color: #ffffff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(224, 122, 95, 0.25);
+    transition: transform 0.15s, background 0.15s;
+}
+button:hover {
+    background: #d0654a;
+    transform: translateY(-1px);
+}
+button:active {
+    transform: translateY(0);
+}
+form > button:not([name="puan"]) { width: 100%; }
 
 /* Puan düğmeleri */
-button[name="puan"] { width: 42px; height: 42px; padding: 0; margin-left: 4px; border: 3px solid #b7dedd; border-radius: 50%; background: white; color: #10343b; transition: transform .15s; }
-button[name="puan"]:hover { transform: scale(1.15); }
-button[value="1"] { --renk: #c62828; }
-button[value="2"] { --renk: #ef6b6b; }
-button[value="3"] { --renk: #f57c00; }
-button[value="4"] { --renk: #7cb342; }
-button[value="5"] { --renk: #1b5e20; }
-button[name="puan"]:active, button[name="puan"].secili { background: var(--renk); border-color: var(--renk); color: white; }
+button[name="puan"] {
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    margin-left: 4px;
+    border: 1.5px solid #d9e2ec;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #1f2933;
+    box-shadow: none;
+    transition: transform 0.15s, border-color 0.15s, background 0.15s, color 0.15s;
+}
+
+button[name="puan"]:hover {
+    transform: scale(1.12);
+    border-color: var(--renk);
+}
+
+button[value="1"] { --renk: #d32f2f; } /* 1: Kırmızı */
+button[value="2"] { --renk: #f57c00; } /* 2: Turuncu */
+button[value="3"] { --renk: #fbc02d; } /* 3: Sarı */
+button[value="4"] { --renk: #8bc34a; } /* 4: Açık yeşil */
+button[value="5"] { --renk: #1b5e20; } /* 5: Koyu yeşil */
+
+button[name="puan"]:active,
+button[name="puan"].secili {
+    background: var(--renk);
+    border-color: var(--renk);
+    color: #ffffff;
+}
