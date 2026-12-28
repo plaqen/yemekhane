@@ -35,8 +35,5 @@ Salı · Ezogelin, kuru fasulye, pilav · ort. 4,6
 ## Neden tekil oy kısıtı önemli?
 Haftalık menü yalnızca panoya asıldığında hangi yemeğin beğenildiğini ölçmek zorlaşır ve israf artar. Ancak bir öğrenci aynı yemeğe birden fazla puan verebilirse ortalama değerler yanıltıcı olur ve menü planlaması hatalı veriye dayanır. `UNIQUE(uye_id, yemek_id)` kısıtı, her öğrenciye yemek başına tek oy hakkı tanıyarak puanlamanın güvenilir kalmasını sağlar.
 
-## Sınırlamalar
-- Verilen menü ve ortalama puanlar örnek amaçlıdır; gerçek sonuçlar yeterli sayıda öğrenci oyu toplandıktan sonra değerlendirilmelidir.
-- Kayıt aşamasında okul/öğrenci doğrulaması yapılmıyorsa aynı kişi farklı hesaplar açarak birden fazla oy verebilir.
-- Ortalama puan tek başına porsiyon, sıcaklık, servis yoğunluğu veya besin/alerjen dengesini yansıtmaz; menü değişikliklerinde yemekhane yönetiminin değerlendirmesi esas alınmalıdır.
+
   
