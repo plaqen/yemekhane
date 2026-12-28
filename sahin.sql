@@ -29,7 +29,7 @@ CREATE TABLE menuler (
     UNIQUE (tarih, yemek_id),
     FOREIGN KEY (yemek_id) REFERENCES yemekler(id)
 );
--- SESSION kayıtları (Vercel'de dosya oturumu güvenilir değil)
+
 CREATE TABLE oturumlar (
     id VARCHAR(128) PRIMARY KEY,
     veri TEXT NOT NULL,

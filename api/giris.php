@@ -17,7 +17,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 ?>
 <!DOCTYPE html>
 <html lang="tr">
-<head><meta charset="UTF-8"><title>Giriş</title></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../stil.css"><title>Giriş</title></head>
 <body>
     <h1>Öğrenci Girişi</h1>
     <p><?= e($hata) ?></p>

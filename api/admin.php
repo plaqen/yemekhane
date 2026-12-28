@@ -27,7 +27,7 @@ $liste = $db->query('SELECT m.id, m.tarih, y.ad FROM menuler m
 ?>
 <!DOCTYPE html>
 <html lang="tr">
-<head><meta charset="UTF-8"><title>Yönetim</title></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../stil.css"><title>Yönetim</title></head>
 <body>
     <h1>Menü Yönetimi</h1>
     <a href="index.php">Menüye dön</a>

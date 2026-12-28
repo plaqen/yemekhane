@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap');
+
+
+body { max-width: 760px; margin: auto; padding: 20px; min-height: 100vh; box-sizing: border-box; background: #e0f4f4; color: #10343b; font-family: 'Baloo 2', sans-serif; }
+h1 { margin: 0 0 12px; padding: 24px; text-align: center; color: white; font-size: 2.4rem; background: linear-gradient(135deg, #1565c0, #26a69a); border-radius: 24px; }
+h1::before { content: "🍽️ "; }
+a { display: inline-block; margin-right: 8px; padding: 4px 16px; border-radius: 20px; background: white; color: #00796b; font-weight: 800; text-decoration: none; }
+p:empty { display: none; }
+
+/* Günler ve yemekler */
+h2 { margin: 28px 0 0; padding: 10px 20px; background: #00796b; color: white; border-radius: 20px 20px 0 0; }
+h2::before { content: "📅 "; }
+ul { margin: 0; padding: 12px; list-style: none; background: white; border-radius: 0 0 20px 20px; box-shadow: 0 8px 20px #00796b33; }
+li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin: 8px 0; padding: 12px 16px; background: #f3fbfb; border-left: 8px solid #26a69a; border-radius: 12px; font-size: 1.1rem; }
+li:hover { background: #d7f0ee; }
+
+/* Formlar */
+input { display: block; box-sizing: border-box; width: 100%; margin: 4px 0 12px; padding: 12px; border: 2px solid #26a69a; border-radius: 12px; font: inherit; }
+button { padding: 8px 20px; border: 0; border-radius: 12px; background: #00796b; color: white; font: inherit; cursor: pointer; }
+
+/* Puan düğmeleri */
+button[name="puan"] { width: 42px; height: 42px; padding: 0; margin-left: 4px; border: 3px solid #b7dedd; border-radius: 50%; background: white; color: #10343b; transition: transform .15s; }
+button[name="puan"]:hover { transform: scale(1.15); }
+button[value="1"] { --renk: #c62828; }
+button[value="2"] { --renk: #ef6b6b; }
+button[value="3"] { --renk: #f57c00; }
+button[value="4"] { --renk: #7cb342; }
+button[value="5"] { --renk: #1b5e20; }
+button[name="puan"]:active, button[name="puan"].secili { background: var(--renk); border-color: var(--renk); color: white; }
