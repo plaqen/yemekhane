@@ -30,7 +30,7 @@ $gunler = $sorgu->fetchAll(PDO::FETCH_GROUP);
     <title>Haftalık Menü</title>
 </head>
 <body>
-    <h1>Haftalık Menü</h1>
+    <h1>🍽️Haftalık Menü</h1>
     <a href="cikis.php">Çıkış</a>
     <?php if ($_SESSION['yonetici']): ?> <a href="admin.php">Yönetim</a><?php endif; ?>
     <p><?= e($mesaj) ?></p>
